@@ -84,5 +84,20 @@
     "transcript": "audio/ep006.transcript.html",
     "vtt": "audio/ep006.vtt",
     "cover": "covers/ep006.jpg"
+  },
+  {
+    "no": 7,
+    "date": "2026-11-30",
+    "title": "Why a cotton knit sags",
+    "summary": "Learn: why a cotton knit sags where a wool one springs back. Style: why saturation, not hue, decides whether two colours clash. The week's pick is the Corkor cork crossbody bag, with Asket as the brand to know.",
+    "file": "audio/ep007.mp3",
+    "bytes": 3998154,
+    "duration": "00:10:39",
+    "music": true,
+    "music_credit": "Music: \u201cFashion Instrumental\u201d by Sub_Clair (Pixabay).",
+    "chapters": "audio/ep007.chapters.json",
+    "transcript": "audio/ep007.transcript.html",
+    "vtt": "audio/ep007.vtt",
+    "cover": "covers/ep007.jpg"
   }
 ]
