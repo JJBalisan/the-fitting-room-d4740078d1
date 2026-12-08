@@ -99,5 +99,20 @@
     "transcript": "audio/ep007.transcript.html",
     "vtt": "audio/ep007.vtt",
     "cover": "covers/ep007.jpg"
+  },
+  {
+    "no": 8,
+    "date": "2026-12-08",
+    "title": "Why fabric pills",
+    "summary": "Learn: why fabric pills, and why the strong fibre is often the culprit. Style: how a neckline decides where the eye goes. The week's pick is the NAE Levi loafer in brown, with a correction that it is not sold out.",
+    "file": "audio/ep008.mp3",
+    "bytes": 4354318,
+    "duration": "00:11:38",
+    "music": true,
+    "music_credit": "Music: \u201cFashion Instrumental\u201d by Sub_Clair (Pixabay).",
+    "chapters": "audio/ep008.chapters.json",
+    "transcript": "audio/ep008.transcript.html",
+    "vtt": "audio/ep008.vtt",
+    "cover": "covers/ep008.jpg"
   }
 ]
