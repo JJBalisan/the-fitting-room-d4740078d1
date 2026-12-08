@@ -15,8 +15,8 @@
       58
     ],
     "format": "No. {no}",
-    "font": "/System/Library/Fonts/Supplemental/Bodoni 72.ttc",
-    "index": 1,
+    "font": "fonts/bodonimoda/BodoniModa-Italic[opsz,wght].ttf",
+    "variation": "Bold Italic",
     "size": 90,
     "max_width": 210
   }
