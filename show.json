@@ -15,8 +15,8 @@
       58
     ],
     "format": "No. {no}",
-    "font": "fonts/bodonimoda/BodoniModa[opsz,wght].ttf",
-    "variation": "Bold",
+    "font": "fonts/bodonimoda/BodoniModa-Italic[opsz,wght].ttf",
+    "variation": "Bold Italic",
     "size": 90,
     "max_width": 210
   }
