@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 43,
+      "title": "Learn: how a sweatshirt is knitted"
+    },
+    {
+      "startTime": 149,
+      "title": "Style: matching the weight of your shoes to the width of your trousers"
+    },
+    {
+      "startTime": 232,
+      "title": "The week in short"
+    },
+    {
+      "startTime": 278,
+      "title": "New in"
+    },
+    {
+      "startTime": 376,
+      "title": "Deals"
+    },
+    {
+      "startTime": 449,
+      "title": "A brand to know: Kowtow"
+    },
+    {
+      "startTime": 523,
+      "title": "News"
+    },
+    {
+      "startTime": 558,
+      "title": "The verdict"
+    }
+  ]
+}

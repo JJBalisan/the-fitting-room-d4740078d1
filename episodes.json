@@ -122,5 +122,20 @@
     "transcript": "audio/ep008.transcript.html",
     "vtt": "audio/ep008.vtt",
     "cover": "covers/ep008.jpg"
+  },
+  {
+    "no": 9,
+    "date": "2026-12-12",
+    "title": "How a sweatshirt is knitted",
+    "summary": "Learn: how a sweatshirt is knitted, loopback terry against brushed fleece. Style: matching the weight of your shoes to the width of your trousers. The week's pick is ISTO's organic cotton khaki chinos at half price.",
+    "file": "audio/ep009.mp3",
+    "bytes": 4085423,
+    "duration": "00:10:53",
+    "music": true,
+    "music_credit": "Music: \u201cFashion Instrumental\u201d by Sub_Clair (Pixabay).",
+    "chapters": "audio/ep009.chapters.json",
+    "transcript": "audio/ep009.transcript.html",
+    "vtt": "audio/ep009.vtt",
+    "cover": "covers/ep009.jpg"
   }
 ]
