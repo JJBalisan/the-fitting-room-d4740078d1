@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/the-fitting-room-d4740078d1/</link>
     <description>A weekly spoken guide to vegan, ethically made clothing: how clothes are made, how to build a style, and what is worth buying this week. Written and narrated by Claude.</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:09:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:08:47 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/the-fitting-room-d4740078d1/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -16,10 +16,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <podcast:block>yes</podcast:block>
     <podcast:locked owner="noreply@jjbalisan.com">yes</podcast:locked>
     <itunes:image href="https://jjbalisan.github.io/the-fitting-room-d4740078d1/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/the-fitting-room-d4740078d1/cover.jpg</url><title>The Fitting Room</title><link>https://jjbalisan.github.io/the-fitting-room-d4740078d1/</link></image>
     <itunes:category text="Arts"/>
+    <item>
+      <title>What plant-based leather percentages mean</title>
+      <description>Learn: what a plant-based leather percentage measures and what the rest of the material is. Style: echoing one shape twice. A thin week with no pick, and a Christmas delivery cut-off on Monday the twenty-first of December. Music: “Fashion Instrumental” by Sub_Clair (Pixabay).</description>
+      <itunes:summary>Learn: what a plant-based leather percentage measures and what the rest of the material is. Style: echoing one shape twice. A thin week with no pick, and a Christmas delivery cut-off on Monday the twenty-first of December. Music: “Fashion Instrumental” by Sub_Clair (Pixabay).</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 08:08:47 +0000</pubDate>
+      <guid isPermaLink="false">the-fitting-room-ep010</guid>
+      <enclosure url="https://jjbalisan.github.io/the-fitting-room-d4740078d1/audio/ep010.mp3" length="2240601" type="audio/mpeg"/>
+      <itunes:duration>00:06:09</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/the-fitting-room-d4740078d1/covers/ep010.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://jjbalisan.github.io/the-fitting-room-d4740078d1/</link>
+      <podcast:chapters url="https://jjbalisan.github.io/the-fitting-room-d4740078d1/audio/ep010.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/the-fitting-room-d4740078d1/audio/ep010.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/the-fitting-room-d4740078d1/audio/ep010.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>How a sweatshirt is knitted</title>
       <description>Learn: how a sweatshirt is knitted, loopback terry against brushed fleece. Style: matching the weight of your shoes to the width of your trousers. The week's pick is ISTO's organic cotton khaki chinos at half price. Music: “Fashion Instrumental” by Sub_Clair (Pixabay).</description>

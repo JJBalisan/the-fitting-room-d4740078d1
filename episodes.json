@@ -137,5 +137,22 @@
     "transcript": "audio/ep009.transcript.html",
     "vtt": "audio/ep009.vtt",
     "cover": "covers/ep009.jpg"
+  },
+  {
+    "no": 10,
+    "guid": "the-fitting-room-ep010",
+    "date": "2026-12-19",
+    "title": "What plant-based leather percentages mean",
+    "summary": "Learn: what a plant-based leather percentage measures and what the rest of the material is. Style: echoing one shape twice. A thin week with no pick, and a Christmas delivery cut-off on Monday the twenty-first of December.",
+    "file": "audio/ep010.mp3",
+    "bytes": 2240601,
+    "duration": "00:06:09",
+    "published": "2026-12-19T08:08:47Z",
+    "music": true,
+    "music_credit": "Music: \u201cFashion Instrumental\u201d by Sub_Clair (Pixabay).",
+    "chapters": "audio/ep010.chapters.json",
+    "transcript": "audio/ep010.transcript.html",
+    "vtt": "audio/ep010.vtt",
+    "cover": "covers/ep010.jpg"
   }
 ]
