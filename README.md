@@ -14,3 +14,11 @@ and audio. The task publishes with the shared kit (`podcast-kit`):
 `duration` and file paths match the MP3s and `feed.xml`. They run on every
 push (`.github/workflows/tests.yml`); locally, run
 `python3 -m unittest discover -s tests` (the duration check needs ffprobe).
+
+## Media checks
+
+Tests run on hosted Ubuntu by default. Set the repository variable
+`CI_RUNNER=self-hosted` to opt main pushes and main manual runs into a
+prepared Linux x64 runner with Python 3.12 and ffprobe. Pull requests and
+other refs stay hosted. Only hosted runners install ffmpeg. Both runners
+require a working ffprobe before testing. Clear the variable to roll back.
