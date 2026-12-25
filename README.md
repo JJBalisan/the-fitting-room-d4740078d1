@@ -17,8 +17,10 @@ push (`.github/workflows/tests.yml`); locally, run
 
 ## Media checks
 
-Tests run on hosted Ubuntu by default. Set the repository variable
-`CI_RUNNER=self-hosted` to opt main pushes and main manual runs into a
-prepared Linux x64 runner with Python 3.12 and ffprobe. Pull requests and
-other refs stay hosted. Only hosted runners install ffmpeg. Both runners
-require a working ffprobe before testing. Clear the variable to roll back.
+Tests run on hosted Ubuntu by default. While the repo is private, the
+repository variable `CI_RUNNER` sends every run to the runner with that
+label, which must have Python 3 and ffprobe. While the repo is public the
+variable is ignored. Never attach a runner to a public repo: a pull request
+can change the workflow itself. Only hosted runners install ffmpeg and
+Python 3.12. A missing tool fails the run by name. Clear the variable to
+roll back.
