@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/the-fitting-room-d4740078d1/</link>
     <description>A weekly spoken guide to vegan, ethically made clothing: how clothes are made, how to build a style, and what is worth buying this week. Written and narrated by Claude.</description>
     <language>en-GB</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:08:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:11:44 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/the-fitting-room-d4740078d1/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -21,6 +21,22 @@
     <itunes:image href="https://jjbalisan.github.io/the-fitting-room-d4740078d1/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/the-fitting-room-d4740078d1/cover.jpg</url><title>The Fitting Room</title><link>https://jjbalisan.github.io/the-fitting-room-d4740078d1/</link></image>
     <itunes:category text="Arts"/>
+    <item>
+      <title>Why a tee's side seam creeps</title>
+      <description>Learn: why a tee's side seam creeps round the body, and what fabric weight does about it. Style: allowing one loud piece in an outfit. The week's pick is a striped heavyweight organic cotton tee from ISTO. Music: “Fashion Instrumental” by Sub_Clair (Pixabay).</description>
+      <itunes:summary>Learn: why a tee's side seam creeps round the body, and what fabric weight does about it. Style: allowing one loud piece in an outfit. The week's pick is a striped heavyweight organic cotton tee from ISTO. Music: “Fashion Instrumental” by Sub_Clair (Pixabay).</itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 08:11:44 +0000</pubDate>
+      <guid isPermaLink="false">the-fitting-room-ep011</guid>
+      <enclosure url="https://jjbalisan.github.io/the-fitting-room-d4740078d1/audio/ep011.mp3" length="3384598" type="audio/mpeg"/>
+      <itunes:duration>00:09:20</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/the-fitting-room-d4740078d1/covers/ep011.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://jjbalisan.github.io/the-fitting-room-d4740078d1/</link>
+      <podcast:chapters url="https://jjbalisan.github.io/the-fitting-room-d4740078d1/audio/ep011.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/the-fitting-room-d4740078d1/audio/ep011.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/the-fitting-room-d4740078d1/audio/ep011.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>What plant-based leather percentages mean</title>
       <description>Learn: what a plant-based leather percentage measures and what the rest of the material is. Style: echoing one shape twice. A thin week with no pick, and a Christmas delivery cut-off on Monday the twenty-first of December. Music: “Fashion Instrumental” by Sub_Clair (Pixabay).</description>

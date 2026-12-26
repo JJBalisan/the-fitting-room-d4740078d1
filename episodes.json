@@ -155,5 +155,22 @@
     "transcript": "audio/ep010.transcript.html",
     "vtt": "audio/ep010.vtt",
     "cover": "covers/ep010.jpg"
+  },
+  {
+    "no": 11,
+    "guid": "the-fitting-room-ep011",
+    "date": "2026-12-26",
+    "title": "Why a tee's side seam creeps",
+    "summary": "Learn: why a tee's side seam creeps round the body, and what fabric weight does about it. Style: allowing one loud piece in an outfit. The week's pick is a striped heavyweight organic cotton tee from ISTO.",
+    "file": "audio/ep011.mp3",
+    "bytes": 3384598,
+    "duration": "00:09:20",
+    "published": "2026-12-26T08:11:44Z",
+    "music": true,
+    "music_credit": "Music: \u201cFashion Instrumental\u201d by Sub_Clair (Pixabay).",
+    "chapters": "audio/ep011.chapters.json",
+    "transcript": "audio/ep011.transcript.html",
+    "vtt": "audio/ep011.vtt",
+    "cover": "covers/ep011.jpg"
   }
 ]
